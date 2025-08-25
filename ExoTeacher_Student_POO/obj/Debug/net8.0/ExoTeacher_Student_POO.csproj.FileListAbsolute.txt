@@ -1,0 +1,15 @@
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\bin\Debug\net8.0\ExoTeacher_Student_POO.exe
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\bin\Debug\net8.0\ExoTeacher_Student_POO.deps.json
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\bin\Debug\net8.0\ExoTeacher_Student_POO.runtimeconfig.json
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\bin\Debug\net8.0\ExoTeacher_Student_POO.dll
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\bin\Debug\net8.0\ExoTeacher_Student_POO.pdb
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.AssemblyInfoInputs.cache
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.AssemblyInfo.cs
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.csproj.CoreCompileInputs.cache
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.sourcelink.json
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.dll
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\refint\ExoTeacher_Student_POO.dll
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.pdb
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ExoTeacher_Student_POO.genruntimeconfig.cache
+C:\Users\ouass\Desktop\C# progets\ExoTeacher_Student_POO\ExoTeacher_Student_POO\obj\Debug\net8.0\ref\ExoTeacher_Student_POO.dll
